@@ -14,7 +14,7 @@
 
 To enable Haxe Checkstyle analysis, add the following to your `.codeclimate.yml configuration` file:
 
-```
+```yml
 engines:
  haxe-checkstyle:
     enabled: true
