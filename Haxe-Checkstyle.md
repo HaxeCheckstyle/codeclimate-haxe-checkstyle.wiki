@@ -1,15 +1,18 @@
 **[Haxe Checkstyle](https://github.com/HaxeCheckstyle/haxe-checkstyle)** is a static analysis tool to help developers write Haxe code that adheres to a coding standard.
 
 **Language**: Haxe
+
 **Checks**: 61
+
 **Categories**: Style, Complexity, Clarity, Duplication, Bug Risk
+
 **Haxe Checkstyle Version**: 2.1.0
 
 ### Enable the Engine
 
 ***
 
-To enable Haxe Checkstyle analysis, add the following to your .codeclimate.yml configuration file: ​:
+To enable Haxe Checkstyle analysis, add the following to your `.codeclimate.yml configuration` file:
 
 ```
 engines:
@@ -28,10 +31,10 @@ More information about the CLI is available in the README here: [https://github.
 
 ***
 
-Configuration documentation is available here: [http://haxecheckstyle.github.io/docs/haxe-checkstyle/setup.html#rules](http://haxecheckstyle.github.io/docs/haxe-checkstyle/setup.html#rules
+Configuration documentation is available here: [http://haxecheckstyle.github.io/docs/haxe-checkstyle/setup.html#rules](http://haxecheckstyle.github.io/docs/haxe-checkstyle/setup.html#rules)
 
 ### Understand the Engine
 
 ***
 
-The Haxe Checkstyle team has done a fantastic job explaining how to use their tool. Please check out their documentation here: [http://haxecheckstyle.github.io/docs](http://haxecheckstyle.github.io/docs)
+For more information about all the checks available and their configuration options, Please check out documentation here: [http://haxecheckstyle.github.io/docs](http://haxecheckstyle.github.io/docs)
