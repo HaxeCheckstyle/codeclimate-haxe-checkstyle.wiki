@@ -2,7 +2,7 @@
 
 **Language**: Haxe
 
-**Checks**: 61
+**Checks**: 62
 
 **Categories**: Style, Complexity, Clarity, Duplication, Bug Risk
 
